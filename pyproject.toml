@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=69", "wheel"]
+requires = ["setuptools>=84.2.1", "wheel>=0.48.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -9,13 +9,13 @@ description = "Find, categorize, draft, and manually control outreach to student
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
-  "beautifulsoup4>=4.12.3",
-  "PyYAML>=6.0.1",
-  "requests>=2.32.0",
+  "beautifulsoup4>=4.15.0",
+  "PyYAML>=6.0.4",
+  "requests>=2.34.2",
 ]
 
 [project.optional-dependencies]
-dev = ["pytest>=8.2.0"]
+dev = ["pytest>=9.2.0"]
 
 [project.scripts]
 wohnheim = "wohnheim_finder.cli:main"
